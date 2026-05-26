@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f7f2ed;
+    color:#222;
+}
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+.left-panel{
+    width:35%;
+    background:linear-gradient(180deg,#ff9b54,#ff7a2f);
+    color:white;
+    padding:80px 50px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.left-panel h1{
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.left-panel p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.left-panel button{
+    width:200px;
+}
+
+.phones{
+    width:65%;
+    padding:40px;
+}
+
+.phone-menu{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:30px;
+}
+
+.phone-menu button{
+    background:#ff8c42;
+    color:white;
+}
+
+.phone{
+    width:340px;
+    height:700px;
+    background:white;
+    border:12px solid #111;
+    border-radius:40px;
+    padding:20px;
+    overflow:hidden;
+    box-shadow:0 20px 50px rgba(0,0,0,0.2);
+}
+
+.screen{
+    display:none;
+}
+
+.screen.active{
+    display:block;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+.card,.video-box,.message,.profile{
+    background:#fff3eb;
+    border-radius:20px;
+    padding:20px;
+    margin-bottom:15px;
+}
+
+button{
+    border:none;
+    padding:12px 20px;
+    border-radius:20px;
+    background:#ff8c42;
+    color:white;
+    cursor:pointer;
+    margin-top:10px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.tags span{
+    background:#ffe2cf;
+    padding:10px 15px;
+    border-radius:20px;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border-radius:15px;
+    border:1px solid #ddd;
+    margin-bottom:20px;
+}
+
+.avatar{
+    width:90px;
+    height:90px;
+    background:#ff8c42;
+    border-radius:50%;
+    margin:0 auto 15px;
+}
+
+.profile{
+    text-align:center;
+}
+
+@media(max-width:1000px){
+    .container{
+        flex-direction:column;
+    }
+
+    .left-panel,
+    .phones{
+        width:100%;
+    }
+
+    .phone{
+        margin:auto;
+    }
+}

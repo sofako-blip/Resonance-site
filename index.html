@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Резонанс</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function showScreen(id){
+    const screens = document.querySelectorAll('.screen');
+    screens.forEach(screen => screen.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+}
+</script>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left-panel">
+        <h1>Музыка находит продюсера быстрее</h1>
+        <p>Без алгоритмов. Только талант и прямой контакт.</p>
+        <button onclick="showScreen('recommendations')">Начать</button>
+    </div>
+
+    <div class="phones">
+
+        <div class="phone-menu">
+            <button onclick="showScreen('recommendations')">01 Рекомендации</button>
+            <button onclick="showScreen('search')">02 Поиск</button>
+            <button onclick="showScreen('video')">03 Видео</button>
+            <button onclick="showScreen('messages')">04 Сообщения</button>
+            <button onclick="showScreen('profile')">05 Профиль</button>
+        </div>
+
+        <div class="phone">
+
+            <div id="recommendations" class="screen active">
+                <h2>Рекомендации</h2>
+                <div class="card">
+                    <h3>MIRA</h3>
+                    <p>Ищу продюсера и музыкантов для совместной работы.</p>
+                    <button>Слушать</button>
+                </div>
+                <div class="card">
+                    <h3>NOVAK</h3>
+                    <p>Меланхоличный бит и живые биты.</p>
+                    <button>Подписаться</button>
+                </div>
+            </div>
+
+            <div id="search" class="screen">
+                <h2>Поиск артистов</h2>
+                <input type="text" placeholder="Поиск по жанру">
+                <div class="tags">
+                    <span>Поп</span>
+                    <span>Рок</span>
+                    <span>Хип-хоп</span>
+                    <span>Инди</span>
+                </div>
+            </div>
+
+            <div id="video" class="screen">
+                <h2>Видео</h2>
+                <div class="video-box">
+                    ▶ Live session MIRA
+                </div>
+                <div class="video-box">
+                    ▶ Концерт NOVAK
+                </div>
+            </div>
+
+            <div id="messages" class="screen">
+                <h2>Сообщения</h2>
+                <div class="message">Привет! Послушал твой трек 🔥</div>
+                <div class="message">Спасибо! Давай обсудим релиз.</div>
+                <div class="message">Созвонимся завтра?</div>
+            </div>
+
+            <div id="profile" class="screen">
+                <h2>Профиль артиста</h2>
+                <div class="profile">
+                    <div class="avatar"></div>
+                    <h3>MIRA</h3>
+                    <p>Артист • Москва</p>
+                    <button>Подписаться</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
